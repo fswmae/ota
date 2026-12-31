@@ -1,6 +1,6 @@
 [
   {
-    "datetime": 1798705380,
+    "datetime": 1798728438,
     "version": "17.2",
     "files": [
       {
@@ -8,8 +8,8 @@
         "os_patch_level": "2026-10-05",
         "os_sdk_level": 37,
         "ota_property_files": "metadata:69:327,metadata.pb:464:205",
-        "sha256": "46fc48fbbc9a7cfbe679517afe2dcc52be7be58c582d9fa2843299ec6c8627db",
-        "size": 3506881887,
+        "sha256": "f69a02cec685a7333db610727dea4bad0c6be7866fc4a6f6fee21cbab0b1865a",
+        "size": 3506908475,
         "url": "https://dl.wsfstore.cc/ota/seventeen-custom/pixelos_e3q-ota.zip"
       }
     ]
