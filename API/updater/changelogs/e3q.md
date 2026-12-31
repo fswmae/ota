@@ -1,5 +1,5 @@
-# PixelOS 17.2 - e3q (GApps)
+# PixelOS 17.2 - e3q GApps
 
-- Build: PixelOS_e3q-17.2-20261231-0849 (GApps, normal fstab)
+- Build: PixelOS_e3q-17.2-20261231-1507
 - Security patch: 2026-10-05
-- Updater changelog URL now points to the fswmae/ota channel
+- SystemUI: status bar clock left padding increased to 16dp, matches lockscreen carrier text; right side unchanged
