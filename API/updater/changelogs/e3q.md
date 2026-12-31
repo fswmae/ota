@@ -1,5 +1,4 @@
-# PixelOS 17.2 - e3q GApps + DFE + EXT4 + R/W
-
-- Build: PixelOS_e3q-17.2-20261231-1447
+- Build: PixelOS_e3q-17.2-20261231-1540
 - Security patch: 2026-10-05
-- SystemUI: status bar clock left padding increased to 16dp, matches lockscreen carrier text; right side unchanged
+- Status bar: clock left padding increased to 16dp, matches lockscreen carrier text; right side unchanged
+- Changelog fixed: updates loaded from the local database were treated as offline, so the changelog was never fetched
