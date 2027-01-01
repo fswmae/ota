@@ -1,4 +1,4 @@
-- Build: PixelOS_e3q-17.2-20261231-1540
+- Build: PixelOS_e3q-17.2-20270101-1131
 - Security patch: 2026-10-05
-- Status bar: clock left padding increased to 16dp, matches lockscreen carrier text; right side unchanged
-- Changelog fixed: updates loaded from the local database were treated as offline, so the changelog was never fetched
+- DSU: fixed image mapping on unencrypted ext4 /data and read-only DSU system image mount, so Generic System Images can boot
+- GSI: SELinux vendor policy version aligned for Android 16/17 GSIs
